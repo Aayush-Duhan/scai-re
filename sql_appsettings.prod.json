@@ -1,0 +1,44 @@
+{
+  "Teradata": {
+    "SourceLanguage": "Teradata"
+  },
+  "Oracle": {
+    "SourceLanguage": "Oracle"
+  },
+  "Transact": {
+    "SourceLanguage": "Transact"
+  },
+  "Redshift": {
+    "SourceLanguage": "Redshift"
+  },
+  "BigQuery": {
+    "SourceLanguage": "BigQuery"
+  },
+  "Synapse": {
+    "SourceLanguage": "AzureSynapse"
+  },
+  "Sybase": {
+    "SourceLanguage": "Sybase"
+  },
+  "Greenplum": {
+    "SourceLanguage": "Greenplum"
+  },
+  "Databricks": {
+    "SourceLanguage": "Databricks"
+  },
+  "Spark": {
+    "SourceLanguage": "Spark"
+  },
+  "Postgresql": {
+    "SourceLanguage": "Postgresql"
+  },
+  "Netezza": {
+    "SourceLanguage": "Netezza"
+  },
+  "Vertica": {
+    "SourceLanguage": "Vertica"
+  },
+  "Hive": {
+    "SourceLanguage": "Hive"
+  }
+}

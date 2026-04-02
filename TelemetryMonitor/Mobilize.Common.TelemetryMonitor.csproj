@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Mobilize.Common.TelemetryMonitor</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp6.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Mobilize.Common.Contracts">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Common.Utils">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Data.Sqlite">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Microsoft.Data.Sqlite.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

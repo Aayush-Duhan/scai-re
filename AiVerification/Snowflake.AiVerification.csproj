@@ -1,0 +1,55 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <AssemblyName>Snowflake.AiVerification</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Library</OutputType>
+    <TargetFramework>netcoreapp9.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Mobilize.Common.ElectronCGIAdapter">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.ElectronCGIAdapter.dll</HintPath>
+    </Reference>
+    <Reference Include="Snowflake.SnowConvert.Jobs">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Snowflake.SnowConvert.Jobs.dll</HintPath>
+    </Reference>
+    <Reference Include="Serilog.Extensions.Logging">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Serilog.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Snowflake.DataMigrator.Core">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Snowflake.DataMigrator.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Snowflake.Data">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Snowflake.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="TinyCsvParser">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\TinyCsvParser.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="YamlDotNet">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\YamlDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="Serilog">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Serilog.dll</HintPath>
+    </Reference>
+    <Reference Include="Serilog.Sinks.File">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Serilog.Sinks.File.dll</HintPath>
+    </Reference>
+    <Reference Include="Snowflake.SnowConvert.Databases">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Snowflake.SnowConvert.Databases.dll</HintPath>
+    </Reference>
+    <Reference Include="Snowflake.SnowConvertDesktop.Common">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Snowflake.SnowConvertDesktop.Common.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

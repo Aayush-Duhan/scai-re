@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Snowflake.SmaDataSource</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp9.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Mobilize.Common.ElectronCGIAdapter">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.ElectronCGIAdapter.dll</HintPath>
+    </Reference>
+    <Reference Include="Snowflake.Data">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Snowflake.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

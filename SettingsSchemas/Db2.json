@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Create estimation reports",
+    "kind": "boolean",
+    "helpText": "Indicates whether or not estimation reports should be generated. By default it's set to FALSE.",
+    "cliLongName": "createestimationreports",
+    "cliShortName": null,
+    "engineName": "CreateEstimationReports",
+    "group": "General",
+    "optional": true,
+    "defaultValue": false,
+    "hidden": true,
+    "isOnlyCLI": false,
+    "isCustom": false
+  },
+  {
+    "title": "Encoding",
+    "kind": "choice",
+    "helpText": "UTF-8 is selected by default. For other file encodings, choose a specific encoding from the list, or try System Default (Preview). Note that this preview feature attempts to use your system's default encoding, which might not be supported.",
+    "cliLongName": "encoding",
+    "cliShortName": "e",
+    "engineName": "Encoding",
+    "group": "General",
+    "allowsMultipleChoices": false,
+    "optional": true,
+    "defaultValue": [
+      65001
+    ],
+    "options": [
+      0,
+      1200,
+      1201,
+      12000,
+      12001,
+      20127,
+      28591,
+      65000,
+      65001
+    ],
+    "isOnlyCLI": false,
+    "isCustom": false
+  },
+  {
+    "title": "Migration context",
+    "kind": "text",
+    "helpText": "Path to the migration context file. This file contains information about the migration process, such as source and target database details.",
+    "cliLongName": "migrationcontextpath",
+    "cliShortName": "c",
+    "engineName": "UserProvidedSymbolsPath",
+    "group": "General",
+    "textKind": "plain",
+    "optional": true,
+    "defaultValue": null,
+    "regex": null,
+    "isOnlyCLI": true,
+    "isCustom": false,
+    "hidden": true
+  }
+]

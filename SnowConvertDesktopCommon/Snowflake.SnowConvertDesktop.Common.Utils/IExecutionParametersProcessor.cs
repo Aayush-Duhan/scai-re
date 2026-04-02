@@ -1,0 +1,10 @@
+using Mobilize.Common.Contracts.CodeProcessor;
+
+namespace Snowflake.SnowConvertDesktop.Common.Utils;
+
+public interface IExecutionParametersProcessor
+{
+	ProductExecutionParameters ProcessBeforeValidation(ProductExecutionParameters productExecutionParameters);
+
+	WorkerExecutionParameters ProcessBeforeExecution(WorkerExecutionParameters workerExecutionParameters);
+}

@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Mobilize.Common.Controller</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp6.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Mobilize.Common.Contracts">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Common.Utils">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Product.Licensing.Manager">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Product.Licensing.Manager.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Product.Licensing.LicenseModel">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Product.Licensing.LicenseModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Fingerprint">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Fingerprint.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.DotNet.PlatformAbstractions">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Microsoft.DotNet.PlatformAbstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Common.TelemetryMonitor">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.TelemetryMonitor.dll</HintPath>
+    </Reference>
+    <Reference Include="CsvHelper">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\CsvHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="Testably.Abstractions.FileSystem.Interface">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Testably.Abstractions.FileSystem.Interface.dll</HintPath>
+    </Reference>
+    <Reference Include="Mobilize.Common.AssessmentModel">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\Mobilize.Common.AssessmentModel.dll</HintPath>
+    </Reference>
+    <Reference Include="TestableIO.System.IO.Abstractions.Wrappers">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\TestableIO.System.IO.Abstractions.Wrappers.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp">
+      <HintPath>..\..\..\..\..\..\..\Program Files\SnowConvertAI CLI\orchestrator\RestSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
